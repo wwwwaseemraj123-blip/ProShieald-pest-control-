@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pest Control Services</title>
+    <style>
+        body { font-family: Arial, sans-serif; background: #f4f4f4; margin: 0; padding: 0; }
+        header { background: #35424a; color: #ffffff; padding: 10px 0; text-align: center; }
+        nav { margin: 10px 0; }
+        nav a { color: #ffffff; margin: 0 15px; text-decoration: none; }
+        section { padding: 20px; margin: 20px; background: #ffffff; border-radius: 5px; }
+        footer { text-align: center; padding: 10px; background: #35424a; color: #ffffff; position: absolute; width: 100%; bottom: 0; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Professional Pest Control Services</h1>
+        <nav>
+            <a href="#services">Services</a>
+            <a href="#about">About Us</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+    <section id="services">
+        <h2>Our Services</h2>
+        <p>We offer a wide range of pest control services including:</p>
+        <ul>
+            <li>Termite Control</li>
+            <li>Rodent Control</li>
+            <li>Ant Control</li>
+            <li>Bed Bug Treatment</li>
+            <li>Commercial Services</li>
+        </ul>
+    </section>
+    <section id="about">
+        <h2>About Us</h2>
+        <p>We are dedicated to providing excellent pest control services to protect your home and business.</p>
+    </section>
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <form onsubmit="handleSubmit(event)">
+            <label for="name">Name:</label>
+            <input type="text" id="name" required>
+            <label for="email">Email:</label>
+            <input type="email" id="email" required>
+            <label for="message">Message:</label>
+            <textarea id="message" required></textarea>
+            <button type="submit">Submit</button>
+        </form>
+    </section>
+    <footer>
+        <p>&copy; 2026 Pest Control Services</p>
+    </footer>
+    <script>
+        function handleSubmit(event) {
+            event.preventDefault();
+            alert('Thank you for contacting us, ' + document.getElementById('name').value + '!');
+        }
+    </script>
+</body>
+</html>
